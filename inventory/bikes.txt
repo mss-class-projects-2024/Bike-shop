@@ -1,0 +1,5 @@
+ID | Brand | Model | Category | Price_USD | Stock
+M001 | Royal Enfield | Himalayan 450 | Adventure | 5800.00 | 4
+M002 | KTM | 390 Adventure | Adventure | 7599.00 | 3
+M003 | Triumph | Tiger 900 Rally Pro | Adventure | 17495.00 | 1
+M004 | Honda | Africa Twin | Adventure | 14899.00 | 2
